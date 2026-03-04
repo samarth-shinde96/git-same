@@ -1,3 +1,3 @@
-a = 5
+a = 12d1
 b = 3
 print("Sum:", a + b)
